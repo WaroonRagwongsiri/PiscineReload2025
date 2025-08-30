@@ -1,0 +1,6 @@
+*.a
+*.gch
+ft_putchar.c
+test*.c
+*.o
+*.out
